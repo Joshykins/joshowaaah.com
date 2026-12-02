@@ -332,6 +332,11 @@
   "title": "Behind “ANCESTRA”: combining Veo with live-action filmmaking",
   "why": "title"
  },
+ "blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma": {
+  "lab": "Google",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "why": "title"
+ },
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/dear-upstairs-neighbors": {
   "lab": "Google",
   "title": "How animators and AI researchers made ‘Dear Upstairs Neighbors’",
@@ -4086,6 +4091,11 @@
  "openai.com/index/openai-available-at-fedramp-moderate": {
   "lab": "OpenAI",
   "title": "OpenAI available at FedRAMP Moderate",
+  "why": "title"
+ },
+ "openai.com/index/openai-aws-reinvent-2026": {
+  "lab": "OpenAI",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
   "why": "title"
  },
  "openai.com/index/openai-board-forms-safety-and-security-committee": {
