@@ -202,6 +202,11 @@
   "title": "Gemini 3.8 text-to-speech says hello",
   "why": "title"
  },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects": {
+  "lab": "Google",
+  "title": "See what 14 builders are making with Gemini 4 models",
+  "why": "title"
+ },
  "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders": {
   "lab": "Google",
   "title": "See what 6 builders are making with Gemini 4 Hydrogen",
@@ -985,6 +990,11 @@
  "openai.com/index/bringing-chatgpt-to-genaimil": {
   "lab": "OpenAI",
   "title": "Bringing ChatGPT to GenAI.mil",
+  "why": "title"
+ },
+ "openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+  "lab": "OpenAI",
+  "title": "Bringing dots to more people in ChatGPT",
   "why": "title"
  },
  "openai.com/index/broad-access-through-consistent-standards": {
@@ -2135,6 +2145,11 @@
  "openai.com/index/expanding-our-presence-in-brazil": {
   "lab": "OpenAI",
   "title": "Expanding OpenAI’s presence in Brazil",
+  "why": "title"
+ },
+ "openai.com/index/expanding-our-salesforce-partnership": {
+  "lab": "OpenAI",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
   "why": "title"
  },
  "openai.com/index/expanding-stargate-to-michigan": {
@@ -3441,6 +3456,11 @@
  "openai.com/index/joint-statement-from-openai-and-microsoft": {
   "lab": "OpenAI",
   "title": "A joint statement from OpenAI and Microsoft",
+  "why": "title"
+ },
+ "openai.com/index/joint-statement-post-quantum-cryptography": {
+  "lab": "OpenAI",
+  "title": "Joint statement on transition to post-quantum cryptography",
   "why": "title"
  },
  "openai.com/index/jump-trading": {
@@ -5311,6 +5331,11 @@
  "openai.com/index/the-defenders-window": {
   "lab": "OpenAI",
   "title": "The Defender’s Window",
+  "why": "title"
+ },
+ "openai.com/index/the-demand-for-frontier-intelligence": {
+  "lab": "OpenAI",
+  "title": "The demand for frontier intelligence",
   "why": "title"
  },
  "openai.com/index/the-den-family-social": {
