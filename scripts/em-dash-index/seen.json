@@ -2102,6 +2102,11 @@
   "title": "A milestone in expanding access to AI",
   "why": "title"
  },
+ "openai.com/index/expanding-ai-access-california-government": {
+  "lab": "OpenAI",
+  "title": "Expanding AI access for California’s public servants",
+  "why": "title"
+ },
  "openai.com/index/expanding-ai-access-us-government": {
   "lab": "OpenAI",
   "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
@@ -2815,6 +2820,11 @@
  "openai.com/index/how-we-detect-frontier-model-misalignment": {
   "lab": "OpenAI",
   "title": "How we detect frontier model misalignment",
+  "why": "title"
+ },
+ "openai.com/index/how-we-measure-alignment": {
+  "lab": "OpenAI",
+  "title": "How we measure alignment",
   "why": "title"
  },
  "openai.com/index/how-we-monitor-internal-coding-agents-misalignment": {
