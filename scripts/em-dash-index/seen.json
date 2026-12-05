@@ -3473,6 +3473,11 @@
   "title": "Joint statement on transition to post-quantum cryptography",
   "why": "title"
  },
+ "openai.com/index/joint-statement-recent-advances-cryptography": {
+  "lab": "OpenAI",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "why": "title"
+ },
  "openai.com/index/jump-trading": {
   "lab": "OpenAI",
   "title": "How Jump Trading is scaling quant research with ChatGPT",
