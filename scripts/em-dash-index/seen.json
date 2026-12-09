@@ -277,6 +277,11 @@
   "title": "Introducing the Multimodal Knowledge Agent benchmark",
   "why": "title"
  },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": {
+  "lab": "Google",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "why": "title"
+ },
  "blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research": {
   "lab": "Google",
   "title": "Deep Research Max: a step change for autonomous research agents",
@@ -3708,6 +3713,11 @@
   "title": "Merge builds product and business tools with OpenAI technology",
   "why": "title"
  },
+ "openai.com/index/millennium-expands-openai-access": {
+  "lab": "OpenAI",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "why": "title"
+ },
  "openai.com/index/mirakl": {
   "lab": "OpenAI",
   "title": "Inside Mirakl's agentic commerce vision",
@@ -5671,6 +5681,11 @@
  "openai.com/index/virgin-atlantic/chatgpt-work": {
   "lab": "OpenAI",
   "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
+  "why": "title"
+ },
+ "openai.com/index/vulnerability-response-with-ai": {
+  "lab": "OpenAI",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
   "why": "title"
  },
  "openai.com/index/warp": {
