@@ -322,6 +322,11 @@
   "title": "Backing 16 green AI projects in Asia-Pacific",
   "why": "title"
  },
+ "blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026": {
+  "lab": "Google",
+  "title": "These organizations are applying AI to climate and nature solutions",
+  "why": "title"
+ },
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-release-notes-podcast-demis-hassabis": {
   "lab": "Google",
   "title": "Hear Google DeepMind CEO Demis Hassabis discuss how world model capabilities are helping AI understand reality.",
@@ -350,6 +355,11 @@
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/ancestra-behind-the-scenes": {
   "lab": "Google",
   "title": "Behind “ANCESTRA”: combining Veo with live-action filmmaking",
+  "why": "title"
+ },
+ "blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship": {
+  "lab": "Google",
+  "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
   "why": "title"
  },
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma": {
@@ -2787,6 +2797,11 @@
   "title": "From assistance to execution: How enterprises put AI to work",
   "why": "title"
  },
+ "openai.com/index/how-much-water-and-electricity-does-ai-use": {
+  "lab": "OpenAI",
+  "title": "How much water and electricity does AI use?",
+  "why": "title"
+ },
  "openai.com/index/how-news-organizations-are-using-ai": {
   "lab": "OpenAI",
   "title": "How news organizations are using AI to advance their vital missions",
@@ -3686,6 +3701,11 @@
  "openai.com/index/mavenagi": {
   "lab": "OpenAI",
   "title": "Automating customer support agents",
+  "why": "title"
+ },
+ "openai.com/index/mazda-openai-automotive-design-astra": {
+  "lab": "OpenAI",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
   "why": "title"
  },
  "openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
@@ -5666,6 +5686,11 @@
  "openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig": {
   "lab": "OpenAI",
   "title": "Vijaye Raji to become CTO of Applications with acquisition of Statsig",
+  "why": "title"
+ },
+ "openai.com/index/violence-interventions-in-chatgpt": {
+  "lab": "OpenAI",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
   "why": "title"
  },
  "openai.com/index/virgin-atlantic": {
