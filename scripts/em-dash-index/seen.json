@@ -139,6 +139,11 @@
   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
   "why": "title"
  },
+ "about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia": {
+  "lab": "Meta",
+  "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+  "why": "title"
+ },
  "api-docs.deepseek.com/news/news0725": {
   "lab": "DeepSeek",
   "title": "DeepSeek API Upgrade | DeepSeek API Docs",
@@ -255,6 +260,11 @@
  "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite": {
   "lab": "Google",
   "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+  "why": "title"
+ },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
+  "lab": "Google",
+  "title": "Accurate, robust transcription for real-world audio",
   "why": "title"
  },
  "blog.google/innovation-and-ai/models-and-research/gemini-models/glanceboard-gemini-flash-nano-banana": {
@@ -2757,6 +2767,11 @@
   "title": "Building a data-driven, efficient culture with AI",
   "why": "title"
  },
+ "openai.com/index/honoring-human-rights-defenders": {
+  "lab": "OpenAI",
+  "title": "Honoring human rights defenders",
+  "why": "title"
+ },
  "openai.com/index/horizon-1000": {
   "lab": "OpenAI",
   "title": "Horizon 1000: Advancing AI for primary healthcare",
@@ -3421,6 +3436,11 @@
  "openai.com/index/investing-in-merge-labs": {
   "lab": "OpenAI",
   "title": "Investing in Merge Labs",
+  "why": "title"
+ },
+ "openai.com/index/investing-in-san-francisco-housing": {
+  "lab": "OpenAI",
+  "title": "Investing in San Francisco",
   "why": "title"
  },
  "openai.com/index/invideo-ai": {
@@ -4756,6 +4776,11 @@
  "openai.com/index/reasoning-models-chain-of-thought-controllability": {
   "lab": "OpenAI",
   "title": "Reasoning models struggle to control their chains of thought, and that’s good",
+  "why": "title"
+ },
+ "openai.com/index/reconstructing-molecular-structures-with-ai": {
+  "lab": "OpenAI",
+  "title": "Reconstructing molecular structures with AI",
   "why": "title"
  },
  "openai.com/index/red-teaming-network": {
