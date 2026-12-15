@@ -3463,6 +3463,11 @@
   "title": "Simplifying contract reviews with AI",
   "why": "title"
  },
+ "openai.com/index/is-insurance-the-answer": {
+  "lab": "OpenAI",
+  "title": "Is insurance the answer?",
+  "why": "title"
+ },
  "openai.com/index/itau-generative-ai": {
   "lab": "OpenAI",
   "title": "How Itaú is building generative AI for its entire customer base",
@@ -3733,6 +3738,11 @@
   "title": "Measuring how AI agents handle everyday wet-lab science",
   "why": "title"
  },
+ "openai.com/index/meet-skydive": {
+  "lab": "OpenAI",
+  "title": "Meet Skydive",
+  "why": "title"
+ },
  "openai.com/index/memory-and-new-controls-for-chatgpt": {
   "lab": "OpenAI",
   "title": "Memory and new controls for ChatGPT",
@@ -3981,6 +3991,11 @@
  "openai.com/index/norad-holiday-collaboration": {
   "lab": "OpenAI",
   "title": "OpenAI and NORAD team up to bring new magic to “NORAD Tracks Santa”",
+  "why": "title"
+ },
+ "openai.com/index/norad-tracks-santa-2026": {
+  "lab": "OpenAI",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
   "why": "title"
  },
  "openai.com/index/notion": {
@@ -4681,6 +4696,11 @@
  "openai.com/index/preply": {
   "lab": "OpenAI",
   "title": "How Preply combines AI and human tutors to personalize learning",
+  "why": "title"
+ },
+ "openai.com/index/preserving-human-understanding": {
+  "lab": "OpenAI",
+  "title": "Preserving human understanding in the age of superintelligence",
   "why": "title"
  },
  "openai.com/index/previewing-gpt-5-6-sol": {
