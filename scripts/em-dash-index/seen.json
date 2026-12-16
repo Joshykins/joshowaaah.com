@@ -144,6 +144,16 @@
   "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
   "why": "title"
  },
+ "about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone": {
+  "lab": "Meta",
+  "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+  "why": "title"
+ },
+ "about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily": {
+  "lab": "Meta",
+  "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+  "why": "title"
+ },
  "api-docs.deepseek.com/news/news0725": {
   "lab": "DeepSeek",
   "title": "DeepSeek API Upgrade | DeepSeek API Docs",
@@ -390,6 +400,11 @@
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-2-5-native-audio": {
   "lab": "Google",
   "title": "Advanced audio dialog and generation with Gemini 2.5",
+  "why": "title"
+ },
+ "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+  "lab": "Google",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
   "why": "title"
  },
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-diffusion": {
@@ -2022,6 +2037,11 @@
   "title": "Filling crucial language learning gaps",
   "why": "title"
  },
+ "openai.com/index/dynamic-weird-machine-programming": {
+  "lab": "OpenAI",
+  "title": "Dynamic Weird Machine Programming",
+  "why": "title"
+ },
  "openai.com/index/edu-for-countries": {
   "lab": "OpenAI",
   "title": "Introducing Edu for Countries",
@@ -2085,6 +2105,11 @@
  "openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic": {
   "lab": "OpenAI",
   "title": "Enhancing news in ChatGPT with The Atlantic",
+  "why": "title"
+ },
+ "openai.com/index/enterprise-ai-in-2027": {
+  "lab": "OpenAI",
+  "title": "AI use is accelerating. So is the gap between companies.",
   "why": "title"
  },
  "openai.com/index/equip-responses-api-computer-environment": {
@@ -5471,6 +5496,11 @@
  "openai.com/index/the-instruction-hierarchy": {
   "lab": "OpenAI",
   "title": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+  "why": "title"
+ },
+ "openai.com/index/the-judgement-bubble": {
+  "lab": "OpenAI",
+  "title": "The judgement bubble",
   "why": "title"
  },
  "openai.com/index/the-kings-trust-and-openai": {
