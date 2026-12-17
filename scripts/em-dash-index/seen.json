@@ -134,6 +134,11 @@
   "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
   "why": "title"
  },
+ "about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features": {
+  "lab": "Meta",
+  "title": "Tell Your Story With New Muse Image and Video Features",
+  "why": "title"
+ },
  "about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu": {
   "lab": "Meta",
   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
@@ -2415,6 +2420,11 @@
  "openai.com/index/global-news-partnerships-le-monde-and-prisa-media": {
   "lab": "OpenAI",
   "title": "Global news partnerships: Le Monde and Prisa Media",
+  "why": "title"
+ },
+ "openai.com/index/global-post-election-report": {
+  "lab": "OpenAI",
+  "title": "Global post-election report",
   "why": "title"
  },
  "openai.com/index/governance-of-superintelligence": {
