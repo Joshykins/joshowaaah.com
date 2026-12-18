@@ -307,6 +307,11 @@
   "title": "Introducing computer use in Gemini 3.5 Flash",
   "why": "title"
  },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": {
+  "lab": "Google",
+  "title": "Introducing Gemini Helium",
+  "why": "title"
+ },
  "blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark": {
   "lab": "Google",
   "title": "Introducing the Multimodal Knowledge Agent benchmark",
@@ -2907,6 +2912,11 @@
   "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
   "why": "title"
  },
+ "openai.com/index/how-we-built-intelligent-ui": {
+  "lab": "OpenAI",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "why": "title"
+ },
  "openai.com/index/how-we-detect-frontier-model-misalignment": {
   "lab": "OpenAI",
   "title": "How we detect frontier model misalignment",
@@ -3211,6 +3221,11 @@
  "openai.com/index/introducing-gpt-live": {
   "lab": "OpenAI",
   "title": "Introducing GPT-Live",
+  "why": "title"
+ },
+ "openai.com/index/introducing-gpt-live-1-2": {
+  "lab": "OpenAI",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
   "why": "title"
  },
  "openai.com/index/introducing-gpt-live-1-in-the-api": {
@@ -3756,6 +3771,11 @@
  "openai.com/index/march-funding-updates": {
   "lab": "OpenAI",
   "title": "New funding to build towards AGI",
+  "why": "title"
+ },
+ "openai.com/index/market-beyond-your-means": {
+  "lab": "OpenAI",
+  "title": "Market beyond your means",
   "why": "title"
  },
  "openai.com/index/match-group": {
