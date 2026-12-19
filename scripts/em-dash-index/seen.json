@@ -144,6 +144,11 @@
   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
   "why": "title"
  },
+ "about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being": {
+  "lab": "Meta",
+  "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+  "why": "title"
+ },
  "about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia": {
   "lab": "Meta",
   "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
@@ -2282,6 +2287,11 @@
   "title": "How Fanatics and OpenAI streamline the fan experience",
   "why": "title"
  },
+ "openai.com/index/faster-inference-with-etched": {
+  "lab": "OpenAI",
+  "title": "From better models to faster inference with Etched",
+  "why": "title"
+ },
  "openai.com/index/fighting-nyt-user-privacy-invasion": {
   "lab": "OpenAI",
   "title": "Fighting the New York Times’ invasion of user privacy",
@@ -2955,6 +2965,11 @@
  "openai.com/index/hugging-face-model-evaluation-security-incident": {
   "lab": "OpenAI",
   "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
+  "why": "title"
+ },
+ "openai.com/index/human-oversight-of-ai-research": {
+  "lab": "OpenAI",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
   "why": "title"
  },
  "openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise": {
