@@ -2657,6 +2657,11 @@
   "title": "GPT-6 and Intelligent UI for everyone",
   "why": "title"
  },
+ "openai.com/index/gpt-ada-physics": {
+  "lab": "OpenAI",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "why": "title"
+ },
  "openai.com/index/gpt-oss-model-card": {
   "lab": "OpenAI",
   "title": "gpt-oss-120b & gpt-oss-20b Model Card",
@@ -3231,6 +3236,11 @@
  "openai.com/index/introducing-gpt-5-for-developers": {
   "lab": "OpenAI",
   "title": "Introducing GPT-5 for developers",
+  "why": "title"
+ },
+ "openai.com/index/introducing-gpt-6-2-cyber": {
+  "lab": "OpenAI",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
   "why": "title"
  },
  "openai.com/index/introducing-gpt-live": {
@@ -4036,6 +4046,11 @@
  "openai.com/index/next-chapter-of-microsoft-openai-partnership": {
   "lab": "OpenAI",
   "title": "The next chapter of the Microsoft–OpenAI partnership",
+  "why": "title"
+ },
+ "openai.com/index/next-generation-game-development": {
+  "lab": "OpenAI",
+  "title": "The next generation of game development",
   "why": "title"
  },
  "openai.com/index/next-phase-of-enterprise-ai": {
@@ -5836,6 +5851,11 @@
  "openai.com/index/virgin-atlantic/chatgpt-work": {
   "lab": "OpenAI",
   "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
+  "why": "title"
+ },
+ "openai.com/index/voyager": {
+  "lab": "OpenAI",
+  "title": "Introducing OpenAI Voyager",
   "why": "title"
  },
  "openai.com/index/vulnerability-response-with-ai": {
