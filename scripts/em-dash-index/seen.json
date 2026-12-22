@@ -442,6 +442,11 @@
   "title": "Gemini achieved gold-medal performance at the International Collegiate Programming Contest World Finals.",
   "why": "title"
  },
+ "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": {
+  "lab": "Google",
+  "title": "How we got Gemini back to the frontier",
+  "why": "title"
+ },
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-1-6": {
   "lab": "Google",
   "title": "Gemini Robotics ER-1.6 enhances reasoning to help robots navigate real-world tasks.",
@@ -505,6 +510,11 @@
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/running-guide-agent": {
   "lab": "Google",
   "title": "Running Guide agent: A step towards running unbounded",
+  "why": "title"
+ },
+ "blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents": {
+  "lab": "Google",
+  "title": "Bringing real-time security oversight to AI agents",
   "why": "title"
  },
  "blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content": {
@@ -1245,6 +1255,11 @@
  "openai.com/index/chatgpt-expanding-world-of-work": {
   "lab": "OpenAI",
   "title": "ChatGPT’s expanding world of work",
+  "why": "title"
+ },
+ "openai.com/index/chatgpt-financial-services-updates": {
+  "lab": "OpenAI",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
   "why": "title"
  },
  "openai.com/index/chatgpt-for-academic-researchers": {
@@ -4463,6 +4478,11 @@
   "title": "Empowering teams to unlock insights faster at OpenAI",
   "why": "title"
  },
+ "openai.com/index/openai-safety-cases-update": {
+  "lab": "OpenAI",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "why": "title"
+ },
  "openai.com/index/openai-safety-update": {
   "lab": "OpenAI",
   "title": "OpenAI safety practices",
@@ -4516,6 +4536,11 @@
  "openai.com/index/openai-welcomes-cfo-cpo": {
   "lab": "OpenAI",
   "title": "OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)",
+  "why": "title"
+ },
+ "openai.com/index/opening-an-openai-office-in-canada": {
+  "lab": "OpenAI",
+  "title": "Opening an OpenAI Office in Canada",
   "why": "title"
  },
  "openai.com/index/operator-system-card": {
