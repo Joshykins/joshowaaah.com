@@ -5473,6 +5473,11 @@
   "title": "Supporting nonprofit and community innovation",
   "why": "title"
  },
+ "openai.com/index/surprising-agent-behavior-in-eim1": {
+  "lab": "OpenAI",
+  "title": "A Sonnet for Another Machine",
+  "why": "title"
+ },
  "openai.com/index/swe-lancer": {
   "lab": "OpenAI",
   "title": "Introducing the SWE-Lancer benchmark",
